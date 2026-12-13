@@ -1,0 +1,13 @@
+name: myworkflow
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print welcome 
+        run: echo "Hello,World"
+
+      - name: print Goodbye
+        run: |
+          echo "bye bye"
+          echo "Software Engineering"
